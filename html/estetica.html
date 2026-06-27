@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Estética Canina | Benji & Terry</title>
+
+<!-- Fuente personalizada del sitio -->
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+
+<!-- Archivo CSS principal -->
+
+<link rel="stylesheet" href="../css/styles.css">
+
+</head>
+
+<body>
+
+<!-- Encabezado principal del sitio -->
+
+<header>
+
+<h1>Benji & Terry Clínica Integral</h1>
+
+<br>
+
+<!-- Menú de navegación -->
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="estetica.html">Estética</a>
+<a href="pension.html">Pensión</a>
+<a href="tienda.html">Tienda</a>
+<a href="citas.html">Citas</a>
+</nav>
+
+</header>
+
+
+<!-- Sección de información general sobre el servicio -->
+
+<section class="presentacion">
+
+<h2>Estética Canina</h2>
+
+<p>
+Ofrecemos servicios de estética para mantener a tu mascota limpia, saludable y feliz.
+Contamos con personal capacitado y productos de alta calidad.
+</p>
+
+</section>
+
+
+<!-- Sección donde se muestran los servicios disponibles -->
+
+<section class="galeria-servicios">
+
+<h2>Nuestros Servicios</h2>
+
+<!-- Contenedor de las tarjetas de servicios -->
+
+<div class="contenedor-servicios">
+
+<!-- Servicio de baño -->
+
+<div class="servicio">
+<img src="../media/Baño.png" alt="Baño">
+<div class="info-servicio">
+<h3>Baño</h3>
+<p>Limpieza completa con productos especiales.</p>
+<p class="precio">$100</p>
+</div>
+</div>
+
+<!-- Servicio de corte -->
+
+<div class="servicio">
+<img src="../media/Corte.png" alt="Corte">
+<div class="info-servicio">
+<h3>Corte</h3>
+<p>Estilo según raza o preferencia.</p>
+<p class="precio">$80</p>
+</div>
+</div>
+
+<!-- Servicio de spa -->
+
+<div class="servicio">
+<img src="../media/Spa.png" alt="Spa">
+<div class="info-servicio">
+<h3>Spa</h3>
+<p>Relajación, hidratación y masaje.</p>
+<p class="precio">$120</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Sección del formulario para cotizar servicios -->
+
+<section class="formulario">
+
+<h2>Cotiza el servicio</h2>
+
+<!-- Formulario principal -->
+
+<form>
+
+<label>Nombre del dueño:</label><br>
+<input type="text" id="dueno"><br><br>
+
+<label>Nombre de la mascota:</label><br>
+<input type="text" id="perro"><br><br>
+
+<label>Tamaño de la mascota:</label><br>
+<select id="tamano">
+<option value="pequeno">Pequeño</option>
+<option value="mediano">Mediano</option>
+<option value="grande">Grande</option>
+</select>
+
+<br><br>
+
+<!-- Selección de servicios mediante casillas -->
+
+<label>Servicios:</label><br>
+
+<input type="checkbox" id="bano"> Baño ($100)<br>
+<input type="checkbox" id="corte"> Corte ($80)<br>
+<input type="checkbox" id="spa"> Spa ($120)<br>
+
+<br>
+
+<!-- Botón para calcular el total -->
+
+<button type="button" onclick="calcularEstetica()">Calcular total</button>
+
+</form>
+
+<!-- Resultado del cálculo de servicios -->
+
+<h3 id="resultadoEstetica"></h3>
+
+</section>
+
+
+<!-- Pie de página del sitio -->
+
+<footer>
+
+<p>contacto@benjiterry.com</p>
+<p>+52 55 0000 0000</p>
+<p>Ciudad de México</p>
+
+<p>© 2026 Benji & Terry Clínica Integral</p>
+
+</footer>
+
+
+<!-- Archivo JavaScript para la lógica de estética -->
+
+<script src="../js/estetica.js"></script>
+
+</body>
+</html>

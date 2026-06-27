@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Tienda | Benji & Terry</title>
+
+<!-- Fuente personalizada del sitio -->
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+
+<!-- Archivo CSS principal -->
+
+<link rel="stylesheet" href="../css/styles.css">
+
+</head>
+
+<body>
+
+<!-- Encabezado principal del sitio -->
+
+<header>
+
+<h1>Benji & Terry Clínica Integral</h1>
+
+<br>
+
+<!-- Menú de navegación -->
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="estetica.html">Estética</a>
+<a href="pension.html">Pensión</a>
+<a href="tienda.html">Tienda</a>
+<a href="citas.html">Citas</a>
+</nav>
+
+</header>
+
+
+<!-- Sección donde se muestran los productos disponibles -->
+
+<section class="galeria-servicios">
+
+<h2>Productos</h2>
+
+<!-- Contenedor de la primera fila de productos -->
+
+<div class="contenedor-servicios">
+
+<!-- Producto: croquetas para perro -->
+
+<div class="servicio"><img src="../media/croquetas.jpg"><p>Croquetas perro</p></div>
+
+<!-- Producto: croquetas para gato -->
+
+<div class="servicio"><img src="../media/croiquetasgato.png"><p>Croquetas gato</p></div>
+
+<!-- Producto: juguete -->
+
+<div class="servicio"><img src="../media/juguete.png"><p>Juguete</p></div>
+
+</div>
+
+<!-- Contenedor de la segunda fila de productos -->
+
+<div class="contenedor-servicios" style="margin-top:20px;">
+
+<!-- Producto: collar -->
+
+<div class="servicio"><img src="../media/collar.png"><p>Collar</p></div>
+
+<!-- Producto: arena para gato -->
+
+<div class="servicio"><img src="../media/areja.png"><p>Arena gato</p></div>
+
+<!-- Producto: shampoo -->
+
+<div class="servicio"><img src="../media/shampoo.png"><p>Shampoo</p></div>
+
+</div>
+
+</section>
+
+
+<!-- Sección del carrito de compras -->
+
+<section class="formulario">
+
+<h2>Carrito, si tu compra es mayor a $500 tienes $50 pesos de descuento :DD</h2>
+
+<!-- Producto 1 en el carrito -->
+
+<div class="carrito-item">
+<span>Croquetas perro ($200)</span>
+<div class="controles">
+<button onclick="cambiarCantidad(0, -1)">-</button>
+<span id="cant0">0</span>
+<button onclick="cambiarCantidad(0, 1)">+</button>
+</div>
+</div>
+
+<!-- Producto 2 en el carrito -->
+
+<div class="carrito-item">
+<span>Croquetas gato ($180)</span>
+<div class="controles">
+<button onclick="cambiarCantidad(1, -1)">-</button>
+<span id="cant1">0</span>
+<button onclick="cambiarCantidad(1, 1)">+</button>
+</div>
+</div>
+
+<!-- Producto 3 en el carrito -->
+
+<div class="carrito-item">
+<span>Juguete ($90)</span>
+<div class="controles">
+<button onclick="cambiarCantidad(2, -1)">-</button>
+<span id="cant2">0</span>
+<button onclick="cambiarCantidad(2, 1)">+</button>
+</div>
+</div>
+
+<!-- Producto 4 en el carrito -->
+
+<div class="carrito-item">
+<span>Collar ($120)</span>
+<div class="controles">
+<button onclick="cambiarCantidad(3, -1)">-</button>
+<span id="cant3">0</span>
+<button onclick="cambiarCantidad(3, 1)">+</button>
+</div>
+</div>
+
+<!-- Producto 5 en el carrito -->
+
+<div class="carrito-item">
+<span>Arena gato ($150)</span>
+<div class="controles">
+<button onclick="cambiarCantidad(4, -1)">-</button>
+<span id="cant4">0</span>
+<button onclick="cambiarCantidad(4, 1)">+</button>
+</div>
+</div>
+
+<!-- Producto 6 en el carrito -->
+
+<div class="carrito-item">
+<span>Shampoo ($130)</span>
+<div class="controles">
+<button onclick="cambiarCantidad(5, -1)">-</button>
+<span id="cant5">0</span>
+<button onclick="cambiarCantidad(5, 1)">+</button>
+</div>
+</div>
+
+<br>
+
+<!-- Botón para calcular el total de la compra -->
+
+<button onclick="calcularCompra()">Calcular total</button>
+
+<!-- Resultado total del carrito -->
+
+<h2 id="resultadoCompra"></h2>
+
+</section>
+
+
+<!-- Pie de página del sitio -->
+
+<footer>
+
+<p>contacto@benjiterry.com</p>
+<p>+52 55 0000 0000</p>
+<p>Ciudad de México</p>
+
+<p>© 2026 Benji & Terry Clínica Integral</p>
+
+</footer>
+
+<!-- Archivo JavaScript para la lógica de la tienda -->
+
+<script src="../js/tienda.js"></script>
+
+</body>
+</html>

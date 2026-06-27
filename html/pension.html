@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Pensión | Benji & Terry</title>
+
+<!-- Fuente personalizada del sitio -->
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+
+<!-- Archivo CSS principal -->
+
+<link rel="stylesheet" href="../css/styles.css">
+
+</head>
+
+<body>
+
+<!-- Encabezado principal del sitio -->
+
+<header>
+
+<h1>Benji & Terry Clínica Integral</h1>
+
+<br>
+
+<!-- Menú de navegación -->
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="estetica.html">Estética</a>
+<a href="pension.html">Pensión</a>
+<a href="tienda.html">Tienda</a>
+<a href="citas.html">Citas</a>
+</nav>
+
+</header>
+
+
+<!-- Sección de información sobre el servicio de pensión -->
+
+<section class="presentacion">
+
+<h2>Pensión para Mascotas</h2>
+
+<p>
+Ofrecemos un espacio seguro, cómodo y supervisado para tu mascota mientras estás fuera.
+Haz clic en un área para seleccionarla.
+</p>
+
+</section>
+
+
+<!-- Sección interactiva para seleccionar el tipo de área -->
+
+<section class="galeria-servicios">
+
+<h2>Selecciona un área</h2>
+
+<!-- Contenedor de las opciones de áreas -->
+
+<div class="contenedor-servicios">
+
+<!-- Área básica -->
+
+<div class="servicio" onclick="seleccionarArea(120)">
+<img src="../media/pension1.png" alt="Área básica">
+<div class="info-servicio">
+<h3>Área básica</h3>
+<p>Espacio cómodo con cuidados esenciales.</p>
+<p class="precio">$120 / día</p>
+</div>
+</div>
+
+<!-- Área premium -->
+
+<div class="servicio" onclick="seleccionarArea(150)">
+<img src="../media/pension2.png" alt="Área premium">
+<div class="info-servicio">
+<h3>Área premium</h3>
+<p>Más espacio y mayor atención.</p>
+<p class="precio">$150 / día</p>
+</div>
+</div>
+
+<!-- Área VIP -->
+
+<div class="servicio" onclick="seleccionarArea(200)">
+<img src="../media/pension3.png" alt="Área VIP">
+<div class="info-servicio">
+<h3>Área VIP</h3>
+<p>Atención personalizada y máxima comodidad.</p>
+<p class="precio">$200 / día</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Sección del formulario para calcular la estancia -->
+
+<section class="formulario">
+
+<h2>Calcula tu estancia</h2>
+
+<!-- Formulario principal -->
+
+<form>
+
+<label>Nombre de la mascota:</label><br>
+<input type="text" id="perro"><br><br>
+
+<label>Área seleccionada:</label><br>
+<select id="costoDia">
+<option value="120">Área básica ($120)</option>
+<option value="150">Área premium ($150)</option>
+<option value="200">Área VIP ($200)</option>
+</select>
+
+<br><br>
+
+<label>Días de estancia:</label><br>
+<input type="number" id="dias"><br><br>
+
+<br>
+
+<!-- Botón para calcular el total -->
+
+<button type="button" onclick="calcularPension()">Calcular total</button>
+
+</form>
+
+<br>
+
+<!-- Resultado del cálculo de la pensión -->
+
+<h3 id="resultadoPension"></h3>
+
+</section>
+
+
+<!-- Pie de página del sitio -->
+
+<footer>
+
+<p>contacto@benjiterry.com</p>
+<p>+52 55 0000 0000</p>
+<p>Ciudad de México</p>
+
+<p>© 2026 Benji & Terry Clínica Integral</p>
+
+</footer>
+
+
+<!-- Archivo JavaScript para la lógica de pensión -->
+
+<script src="../js/pension.js"></script>
+
+</body>
+</html>
